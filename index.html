@@ -1,706 +1,500 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dentum دنتوم | عيادة أسنان د. محمد طنطاوي — صلاح سالم، الإسماعيلية</title>
-<meta name="description" content="عيادة Dentum لطب الأسنان مع د. محمد طنطاوي في 58 شارع صلاح سالم بالإسماعيلية. تقييم 5.0 من 124 تقييم حقيقي على جوجل ماب. احجز بمكالمة أو واتساب.">
-<meta property="og:title" content="Dentum دنتوم | عيادة أسنان — الإسماعيلية">
-<meta property="og:description" content="ابتسامة أصحّ، ثقة أكبر. تقييم 5.0 من 124 تقييم على جوجل ماب.">
-<meta property="og:image" content="a/reception.webp">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#0E2148">
-<link rel="icon" href="a/logo.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دنتوم لطب الأسنان — د. محمد طنطاوي | أول زيارة</title>
+<meta name="description" content="جولة في عيادة دنتوم لطب الأسنان بالإسماعيلية — د. محمد طنطاوي. تقييم 5.0 من 124 تقييم حقيقي على جوجل ماب.">
+<link rel="icon" type="image/png" href="a/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="a/reception.webp">
-<script type="application/ld+json">
-{
- "@context":"https://schema.org",
- "@type":"Dentist",
- "name":"Dentum Dental Clinic | Dr. Mohamed Tantawy",
- "telephone":"+201028229622",
- "address":{"@type":"PostalAddress","streetAddress":"58 Salah Salem St","addressLocality":"Ismailia","addressCountry":"EG"},
- "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"124"},
- "openingHours":["Sa-We 16:30-23:00","Th 15:30-21:30"]
-}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Noto+Kufi+Arabic:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0E2148; --navy2:#16305C; --navy3:#0A1834;
-  --blue:#2E63B8; --blue-l:#6FA3E0; --sky:#EEF4FB; --sky2:#E2EDF9;
-  --ink:#0E1B33; --ink2:#4A5B7A; --white:#FFFFFF;
-  --star:#F5A623; --line:rgba(14,33,72,.12);
-  --disp:'Alexandria',sans-serif; --body:'IBM Plex Sans Arabic',sans-serif;
-  --ease:cubic-bezier(.16,1,.3,1);
+  --paper:#FBFCFE; --porcelain:#EFF3F9; --ink:#0C1B34; --ink2:#47587A;
+  --blue:#2E63B8; --blue-l:#6FA3E0; --line:#DCE5F2; --night:#08142C;
+  --gold:#F2B53C;
+  --disp:'Noto Kufi Arabic',sans-serif; --body:'Almarai',sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{font-family:var(--body);background:var(--white);color:var(--ink);font-size:17px;line-height:1.75;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
-::selection{background:var(--blue);color:#fff}
-img{display:block;max-width:100%;height:auto}
+body{font-family:var(--body);background:var(--night);color:var(--ink);font-size:17px;line-height:1.8;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-a,button{touch-action:manipulation}
-a:focus-visible,button:focus-visible{outline:3px solid var(--blue-l);outline-offset:3px;border-radius:8px}
-h1,h2,h3{font-family:var(--disp);line-height:1.22;text-wrap:balance}
-.tel{direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-variant-numeric:tabular-nums}
-.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(20px,4vw,48px)}
-.skip{position:fixed;top:-60px;right:16px;z-index:200;background:var(--navy);color:#fff;padding:10px 18px;border-radius:10px;transition:top .2s}
-.skip:focus{top:12px}
+::selection{background:var(--blue);color:#fff}
 
 /* ---------- loader ---------- */
-#loader{position:fixed;inset:0;z-index:100;background:var(--navy3);display:grid;place-items:center;transition:opacity .55s var(--ease),visibility .55s}
-#loader.done{opacity:0;visibility:hidden}
-#loader .lg{display:flex;flex-direction:column;align-items:center;gap:18px}
-#loader img{width:74px;height:74px;border-radius:50%;animation:lpulse 1.4s var(--ease) infinite}
-#loader span{font-family:var(--disp);font-weight:800;letter-spacing:.35em;color:#CFE0F6;font-size:.8rem;text-indent:.35em}
-@keyframes lpulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.9);opacity:.75}}
+.loader{position:fixed;inset:0;z-index:100;background:var(--night);display:grid;place-items:center;transition:opacity .7s ease,visibility .7s}
+.loader.off{opacity:0;visibility:hidden}
+.loader img{width:84px;height:84px;border-radius:50%;animation:pulse 1.6s ease infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.07);opacity:1}}
 
-/* ---------- nav ---------- */
-nav{position:fixed;inset-inline:0;top:0;z-index:90;padding:14px 0;transition:background .35s,box-shadow .35s,padding .35s,transform .45s var(--ease)}
-nav.solid{background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);padding:9px 0}
-nav.hide{transform:translateY(-110%)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:11px}
-.brand img{width:42px;height:42px;border-radius:50%;box-shadow:0 4px 14px rgba(14,33,72,.25)}
-.brand .bn{display:flex;flex-direction:column;line-height:1.15}
-.brand .bn b{font-family:var(--disp);font-weight:800;font-size:1.06rem;color:#fff;transition:color .35s}
-.brand .bn small{font-size:.68rem;color:#B9CCEA;font-weight:500;transition:color .35s}
-nav.solid .brand .bn b{color:var(--navy)}
-nav.solid .brand .bn small{color:var(--ink2)}
-.nav-links{display:flex;gap:26px;font-size:.92rem;font-weight:500}
-.nav-links a{color:#D7E4F7;position:relative;padding:4px 0;transition:color .35s}
-nav.solid .nav-links a{color:var(--ink2)}
-.nav-links a::after{content:"";position:absolute;bottom:0;right:0;width:0;height:2px;background:var(--blue-l);border-radius:2px;transition:width .3s var(--ease)}
-.nav-links a:hover::after{width:100%}
-.nav-cta{display:flex;align-items:center;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--body);font-weight:600;font-size:.95rem;border:none;cursor:pointer;border-radius:999px;padding:13px 26px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
-.btn svg{width:18px;height:18px;flex:none}
-.btn:active{transform:scale(.96)}
-.btn-call{background:var(--white);color:var(--navy)}
-.btn-call:hover{transform:translateY(-2px);box-shadow:0 12px 28px -8px rgba(255,255,255,.35)}
-nav.solid .btn-call{background:var(--blue);color:#fff}
-nav.solid .btn-call:hover{box-shadow:0 12px 26px -8px rgba(46,99,184,.55)}
-.btn-wa{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.35)}
-.btn-wa:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
-@media(max-width:900px){.nav-links{display:none}}
-@media(max-width:480px){.nav-cta .btn span{display:none}.nav-cta .btn{padding:12px 14px}}
+/* ---------- floating mark ---------- */
+.mark{position:fixed;top:16px;inset-inline:16px;z-index:50;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
+.mark>*{pointer-events:auto}
+.brand-chip{display:flex;align-items:center;gap:10px;background:rgba(8,20,44,.55);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px;padding:7px 14px 7px 8px;color:#fff}
+.brand-chip img{width:34px;height:34px;border-radius:50%}
+.brand-chip b{font-family:var(--disp);font-size:.86rem;font-weight:700;letter-spacing:.02em}
+.phone-chip{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.92);color:var(--ink);border-radius:999px;padding:9px 16px;font-family:var(--disp);font-weight:700;font-size:.86rem;box-shadow:0 10px 26px -12px rgba(8,20,44,.5);transition:transform .3s var(--ease)}
+.phone-chip:hover{transform:translateY(-2px)}
+.phone-chip svg{width:16px;height:16px;stroke:var(--blue)}
+.phone-chip span{direction:ltr;unicode-bidi:isolate}
 
-/* ---------- hero ---------- */
-.hero{position:relative;min-height:100svh;color:#fff;display:flex;align-items:flex-end;overflow:hidden;padding:150px 0 110px}
-.hero-bg{position:absolute;inset:0;z-index:0}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;transform:scale(1.06);will-change:transform}
-.hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(9,20,45,.96) 0%,rgba(9,20,45,.62) 42%,rgba(9,20,45,.28) 72%,rgba(9,20,45,.42) 100%),linear-gradient(270deg,rgba(9,20,45,.78) 0%,rgba(9,20,45,.15) 55%,transparent 80%)}
-.hero-word{position:absolute;bottom:6vw;left:-2vw;z-index:1;font-family:var(--disp);font-weight:900;font-size:20vw;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.07);pointer-events:none;user-select:none;white-space:nowrap;direction:ltr}
-.hero-wrap{position:relative;z-index:2;width:100%}
-.hero-copy{max-width:760px}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.82rem;font-weight:600;letter-spacing:.05em;color:#D8E7FA;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 17px;margin-bottom:28px;backdrop-filter:blur(8px)}
-.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--star);display:inline-block;animation:blink 2.2s infinite}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
-.hero h1{font-size:clamp(2.9rem,7.6vw,5.8rem);font-weight:900;line-height:1.13;letter-spacing:-.01em;margin-bottom:24px;text-shadow:0 4px 40px rgba(9,20,45,.5)}
-.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
-.hero h1 .ln>span{display:inline-block;transform:translateY(112%);filter:blur(7px)}
-.hero h1 .grad{background:linear-gradient(90deg,#8FBDF5,#C4DEFC 50%,var(--star) 135%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .sub{font-size:clamp(1rem,1.6vw,1.18rem);color:#D3E1F5;max-width:36rem;font-weight:300;line-height:1.95;margin-bottom:36px;text-shadow:0 2px 18px rgba(9,20,45,.6)}
-.hero .sub b{color:#fff;font-weight:600}
-.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:36px}
-.btn-hero-call{background:var(--white);color:var(--navy);font-size:1.04rem;padding:17px 34px}
-.btn-hero-call:hover{transform:translateY(-3px);box-shadow:0 18px 38px -10px rgba(255,255,255,.4)}
-.btn-hero-wa{background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.4);color:#fff;font-size:1.04rem;padding:17px 34px;backdrop-filter:blur(8px)}
-.btn-hero-wa:hover{background:rgba(255,255,255,.2);transform:translateY(-3px)}
-.rate-row{display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;background:rgba(9,20,45,.45);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:13px 20px;backdrop-filter:blur(10px)}
-.rate-row .stars{display:flex;gap:3px}
-.rate-row .stars svg{width:19px;height:19px;fill:var(--star)}
-.rate-row .rt{font-size:.93rem;color:#D3E1F5}
-.rate-row .rt b{color:#fff;font-family:var(--disp)}
-.glink{font-size:.83rem;color:#9DC0F0;border-bottom:1px dashed rgba(157,192,240,.55);padding-bottom:1px}
-.glink:hover{color:#fff}
-.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;color:rgba(255,255,255,.65);font-size:.75rem;font-weight:500;letter-spacing:.08em}
-.scroll-hint svg{width:18px;height:18px;stroke:rgba(255,255,255,.65);animation:hintdrop 1.8s var(--ease) infinite}
-@keyframes hintdrop{0%,100%{transform:translateY(0);opacity:.6}50%{transform:translateY(6px);opacity:1}}
+/* ---------- rail ---------- */
+.rail{position:fixed;top:50%;left:18px;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:14px}
+.rail a{display:flex;align-items:center;gap:9px;color:rgba(255,255,255,.5);font-size:.72rem;font-weight:700}
+.rail .dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);border:1px solid rgba(255,255,255,.35);transition:all .35s var(--ease);flex:none}
+.rail .lbl{opacity:0;transform:translateX(6px);transition:all .35s var(--ease);white-space:nowrap;text-shadow:0 1px 8px rgba(8,20,44,.8)}
+.rail a.on{color:#fff}
+.rail a.on .dot{background:var(--gold);border-color:var(--gold);transform:scale(1.35)}
+.rail a.on .lbl{opacity:1;transform:none}
+.rail.light a{color:rgba(12,27,52,.55)}
+.rail.light .dot{background:rgba(12,27,52,.25);border-color:rgba(12,27,52,.25)}
+.rail.light a.on{color:var(--ink)}
+.rail.light a.on .dot{background:var(--blue);border-color:var(--blue)}
+.rail.light .lbl{text-shadow:none}
+@media(max-width:900px){.rail{display:none}}
+
+/* ---------- stage & scenes ---------- */
+.stage{position:fixed;inset:0;z-index:0;background:var(--night)}
+.scene{position:absolute;inset:0;opacity:0;overflow:hidden}
+.scene:first-child{opacity:1}
+.scene .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.scene::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,44,.42),rgba(8,20,44,.12) 40%,rgba(8,20,44,.5))}
+.scene[data-scene=reception]::after{background:linear-gradient(180deg,rgba(8,20,44,.5),rgba(8,20,44,.08) 45%,rgba(8,20,44,.55))}
+.scene[data-scene=work]{background:radial-gradient(110% 80% at 50% 38%,#0F2050 0%,#08142C 60%,#050D1F 100%)}
+.scene[data-scene=work]::after{background:linear-gradient(180deg,rgba(8,20,44,.5),rgba(8,20,44,.1) 45%,rgba(8,20,44,.55))}
+.work-mood{position:absolute;inset:0;display:grid;place-items:center}
+.work-mood img{width:min(460px,62vw);opacity:.14;filter:blur(1.5px) saturate(1.2);animation:slowfloat 9s ease-in-out infinite}
+@keyframes slowfloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-16px) scale(1.03)}}
+.scene[data-scene=night]::after{background:linear-gradient(180deg,rgba(8,20,44,.62),rgba(8,20,44,.34) 40%,rgba(8,20,44,.78))}
+/* door scene: lit sign on a dark wall */
+.scene[data-scene=door]{display:flex;justify-content:center;background:radial-gradient(120% 90% at 50% 30%,#12254C 0%,#08142C 62%,#050D1F 100%)}
+.scene[data-scene=door]::after{background:radial-gradient(90% 60% at 50% 42%,transparent 40%,rgba(5,13,31,.55) 100%)}
+.door-sign{position:relative;width:min(600px,80vw);margin-top:11vh;filter:brightness(.38) saturate(.9);will-change:filter}
+.door-sign img{width:100%;border-radius:10px;box-shadow:0 0 90px -8px rgba(111,163,224,.55),0 0 34px rgba(111,163,224,.3)}
+
+/* ---------- chapters over the stage ---------- */
+main{position:relative;z-index:1}
+.chapter{position:relative;min-height:150vh;display:flex;padding:clamp(18px,4vw,56px)}
+.plate{background:rgba(251,252,254,.86);border:1px solid rgba(255,255,255,.65);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:20px;padding:clamp(22px,3vw,34px);max-width:470px;box-shadow:0 30px 60px -28px rgba(8,20,44,.45)}
+.plate.dark{background:rgba(9,20,45,.6);border-color:rgba(255,255,255,.16);color:#EDF3FD}
+.kicker{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-size:.78rem;font-weight:700;letter-spacing:.05em;color:var(--blue);margin-bottom:12px}
+.kicker::before{content:'';width:26px;height:2px;background:var(--blue);border-radius:2px}
+.plate.dark .kicker{color:var(--blue-l)}
+.plate.dark .kicker::before{background:var(--blue-l)}
+.plate h2{font-family:var(--disp);font-weight:800;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.35;letter-spacing:-.01em;margin-bottom:12px}
+.plate p{color:var(--ink2);font-size:.98rem}
+.plate.dark p{color:#B9CCEE}
+.notes{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.note{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.8rem;font-weight:700;color:var(--ink)}
+.note b{color:var(--blue);font-family:var(--disp)}
+.plate.dark .note{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#EDF3FD}
+.plate.dark .note b{color:var(--gold)}
+.notes-src{display:block;margin-top:12px;font-size:.72rem;color:var(--ink2)}
+.plate.dark .notes-src{color:#8FA5CC}
+/* chapter layouts */
+#door{align-items:stretch;justify-content:center;text-align:center;min-height:170vh;padding:0}
+#door .cap{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 20px 9vh}
+#door .cap{max-width:640px;color:#DCE8F9}
+#door .cap .ar{font-family:var(--disp);font-weight:800;font-size:clamp(1.5rem,3.2vw,2.3rem);line-height:1.5;color:#fff;margin-bottom:14px;text-shadow:0 2px 30px rgba(5,13,31,.9)}
+#door .cap .en{font-family:var(--disp);font-size:.8rem;font-weight:600;letter-spacing:.28em;color:var(--blue-l);text-transform:uppercase;direction:ltr;margin-bottom:22px}
+#door .cap p{color:#A9BFE6;font-size:.95rem}
+.cue{display:inline-flex;flex-direction:column;align-items:center;gap:8px;margin-top:34px;color:#8FA5CC;font-size:.78rem;font-weight:700}
+.cue i{width:1.5px;height:44px;background:linear-gradient(180deg,var(--blue-l),transparent);display:block;animation:drip 1.8s ease infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+#reception{align-items:flex-end;justify-content:flex-start}
+#room{align-items:flex-start;justify-content:flex-end;padding-top:16vh}
+#doctor{align-items:flex-end;justify-content:flex-end}
+
+/* ---------- mirror (full-bleed slider) ---------- */
+.mirror{position:relative;height:100svh;min-height:560px;background:#000;overflow:hidden}
+.mirror .frame{position:absolute;inset:0;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.mirror .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 46%;pointer-events:none}
+.mirror .before{clip-path:inset(0 0 0 var(--pos,50%))}
+.mirror .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 26px rgba(0,0,0,.6);pointer-events:none}
+.mirror .handle::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.45)}
+.mirror .handle svg{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:26px;height:26px;stroke:var(--ink);z-index:2;pointer-events:none}
+.mirror .tag{position:absolute;top:18px;z-index:3;background:rgba(9,20,45,.72);color:#fff;font-family:var(--disp);font-size:.8rem;font-weight:700;padding:8px 18px;border-radius:999px;backdrop-filter:blur(6px)}
+.mirror .tag.b{inset-inline-start:18px}
+.mirror .tag.a{inset-inline-end:18px;background:rgba(255,255,255,.92);color:var(--ink)}
+.mirror .title{position:absolute;top:0;inset-inline:0;z-index:3;display:flex;flex-direction:column;align-items:center;padding-top:9vh;text-align:center;color:#fff;pointer-events:none;text-shadow:0 2px 26px rgba(0,0,0,.7)}
+.mirror .title .kicker{color:#fff;justify-content:center}
+.mirror .title .kicker::before{background:#fff}
+.mirror .title h2{font-family:var(--disp);font-weight:900;font-size:clamp(1.9rem,4.6vw,3.2rem);letter-spacing:-.01em}
+.mirror .title p{color:#D7E4F8;font-size:.95rem;margin-top:8px}
+.mirror .hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:3;background:rgba(9,20,45,.78);color:#fff;font-size:.82rem;font-weight:700;padding:10px 20px;border-radius:999px;backdrop-filter:blur(6px);pointer-events:none;transition:opacity .45s;display:flex;align-items:center;gap:9px}
+.mirror .hint svg{width:16px;height:16px;stroke:#9DC0F0}
+.mirror .hint.off{opacity:0}
+.mirror .src{position:absolute;bottom:26px;inset-inline-end:20px;z-index:3;color:rgba(255,255,255,.55);font-size:.7rem}
+
+/* ---------- smiles wall ---------- */
+.smiles{position:relative;background:var(--paper);padding:16vh 0 12vh;overflow:hidden}
+.smiles .head{position:relative;z-index:2;text-align:center;max-width:620px;margin:0 auto 8vh;padding:0 20px}
+.smiles .head .kicker{justify-content:center}
+.smiles .head .kicker::before{background:var(--blue)}
+.smiles .head h2{font-family:var(--disp);font-weight:900;font-size:clamp(2rem,4.6vw,3.1rem);letter-spacing:-.012em}
+.smiles .head p{color:var(--ink2);margin-top:10px;font-size:.98rem}
+.wall{max-width:1240px;margin:0 auto;columns:4 250px;column-gap:18px;padding:0 20px}
+.wall figure{break-inside:avoid;margin-bottom:18px;border-radius:16px;overflow:hidden;box-shadow:0 26px 54px -22px rgba(12,27,52,.35);transform:rotate(var(--rot));will-change:transform;background:#fff;position:relative}
+.wall figure img{width:100%;aspect-ratio:var(--ar,4/4.4);object-fit:cover}
+.wall figcaption{position:absolute;bottom:10px;inset-inline-start:10px;background:rgba(9,20,45,.78);color:#fff;font-size:.68rem;font-weight:700;padding:5px 12px;border-radius:999px;backdrop-filter:blur(4px)}
+.smiles .foot{position:relative;z-index:2;text-align:center;margin-top:6vh;padding:0 20px;color:var(--ink2);font-size:.9rem}
+.smiles .foot b{color:var(--ink);font-family:var(--disp)}
 @media(max-width:900px){
-  .hero{padding:120px 0 96px}
-  .hero-word{font-size:30vw;bottom:12vw}
-  .scroll-hint{display:none}
+  .wall{columns:2 160px;column-gap:12px;padding:0 14px}
+  .wall figure{margin-bottom:12px}
 }
 
-/* ---------- marquee ---------- */
-.marquee{background:var(--blue);color:#fff;overflow:hidden;padding:15px 0;transform:rotate(-1.1deg) scale(1.02);margin:-18px 0 0;position:relative;z-index:4;box-shadow:0 14px 30px -14px rgba(14,33,72,.45)}
-.marquee.rev{background:var(--navy);transform:rotate(0);margin:0;box-shadow:none}
-.mq-track{display:flex;gap:44px;width:max-content;animation:mq 26s linear infinite}
-.marquee.rev .mq-track{animation-duration:34s}
-.mq-track span{font-family:var(--disp);font-weight:700;font-size:1rem;white-space:nowrap;display:flex;align-items:center;gap:44px}
-.mq-track i{font-style:normal;opacity:.55}
-@keyframes mq{to{transform:translateX(50%)}}
+/* ---------- words ---------- */
+.words{position:relative;background:var(--night);color:#fff;padding:20vh 0;overflow:hidden}
+.words .in{max-width:1100px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+.words .stat{display:flex;align-items:baseline;gap:16px;direction:ltr;margin-bottom:7vh}
+.words .stat .n{font-family:var(--disp);font-weight:900;font-size:clamp(4.4rem,12vw,9rem);line-height:1;color:var(--gold);letter-spacing:-.02em}
+.words .stat .t{font-family:var(--disp);font-weight:700;font-size:clamp(1rem,2.2vw,1.4rem);color:#B9CCEE;direction:rtl}
+.words blockquote{direction:ltr;unicode-bidi:isolate;font-family:Georgia,serif;font-style:italic;font-size:clamp(1.25rem,2.6vw,1.9rem);line-height:1.65;color:#EAF2FD;max-width:760px;border-left:3px solid var(--blue-l);padding-left:clamp(18px,3vw,34px)}
+.words .who{margin-top:26px;color:#8FA5CC;font-size:.9rem}
+.words .who b{color:#fff}
+.words .glink{display:inline-flex;align-items:center;gap:8px;margin-top:30px;color:var(--blue-l);font-weight:700;font-size:.92rem;border-bottom:1px dashed rgba(111,163,224,.5);padding-bottom:2px}
+.words .q-mark{position:absolute;top:6vh;inset-inline-end:4vw;font-family:Georgia,serif;font-size:clamp(10rem,26vw,20rem);line-height:1;color:rgba(111,163,224,.12);pointer-events:none;user-select:none}
 
-/* ---------- section scaffolding ---------- */
-section{padding:clamp(72px,9vw,120px) 0}
-.sec-head{max-width:720px;margin-bottom:clamp(40px,5vw,64px)}
-.sec-head.center{margin-inline:auto;text-align:center}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;letter-spacing:.06em;color:var(--blue);margin-bottom:14px}
-.kicker::before{content:"";width:26px;height:2px;background:var(--blue);border-radius:2px}
-.sec-head.center .kicker::after{content:"";width:26px;height:2px;background:var(--blue);border-radius:2px}
-.sec-head h2{font-size:clamp(1.9rem,4vw,3rem);font-weight:800;color:var(--navy)}
-.sec-head p{color:var(--ink2);margin-top:14px;font-size:1.02rem}
-.dark .sec-head h2{color:#fff}
-.dark .sec-head p{color:#B9CCEA}
-
-/* ---------- section overlap transitions ---------- */
-section{padding-bottom:calc(clamp(72px,9vw,120px) + 40px)}
-.proof,.ba,.cases,.services,.tour,.review,.visit{position:relative;border-radius:36px 36px 0 0;margin-top:-36px;z-index:3}
-footer{border-radius:36px 36px 0 0;margin-top:-36px;position:relative;z-index:3}
-.marquee{z-index:6}
-.hero{z-index:1}
-
-/* ---------- typography polish ---------- */
-.sec-head h2{letter-spacing:-.012em;font-weight:900}
-.ba-copy h2{letter-spacing:-.012em}
-.svc h3{letter-spacing:-.005em}
-
-/* ---------- proof ---------- */
-.proof{background:var(--white)}
-.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:52px}
-.stat{background:var(--sky);border:1px solid var(--line);border-radius:22px;padding:34px 26px;text-align:center;position:relative;overflow:hidden}
-.stat::before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:linear-gradient(90deg,var(--blue),var(--blue-l))}
-.stat b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(2.6rem,4.5vw,3.6rem);color:var(--navy);line-height:1.1;font-variant-numeric:tabular-nums}
-.stat b .u{font-size:1.3rem;color:var(--blue);font-weight:800}
-.stat span{color:var(--ink2);font-size:.93rem;font-weight:500}
-.topics{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.topic{display:inline-flex;align-items:center;gap:9px;background:var(--white);border:1.5px solid var(--line);border-radius:999px;padding:11px 20px;font-size:.93rem;font-weight:500;color:var(--ink);transition:border-color .25s,transform .25s var(--ease),box-shadow .25s}
-.topic:hover{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 12px 24px -12px rgba(46,99,184,.35)}
-.topic b{font-family:var(--disp);color:var(--blue);font-weight:800}
-.topic svg{width:16px;height:16px;stroke:var(--blue)}
-@media(max-width:760px){.proof-grid{grid-template-columns:1fr 1fr}.stat:first-child{grid-column:1/-1}}
-
-/* ---------- before / after ---------- */
-.ba{background:linear-gradient(180deg,var(--navy3),var(--navy) 60%,var(--navy2));color:#fff;position:relative;overflow:hidden}
-.ba .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(34px,5vw,72px);align-items:center}
-.ba-copy h2{color:#fff;font-size:clamp(2rem,4.4vw,3.3rem);font-weight:900;margin-bottom:18px}
-.ba-copy h2 em{font-style:normal;color:var(--blue-l)}
-.ba-copy p{color:#B9CCEE;font-weight:300;line-height:1.95;margin-bottom:26px}
-.ba-note{display:flex;align-items:center;gap:10px;color:#8FB4E8;font-size:.86rem}
-.ba-note svg{width:18px;height:18px;stroke:#8FB4E8;flex:none}
-.ba-stage{position:relative}
-.ba-frame{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 44px 90px -28px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.1),0 0 110px -30px rgba(111,163,224,.4);cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.ba-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 53%;pointer-events:none}
-.ba-before{clip-path:inset(0 0 0 var(--pos,50%))}
-.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 24px rgba(0,0,0,.5);pointer-events:none}
-.ba-handle::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.4);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E2148' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 7l-4 5 4 5M16 7l4 5-4 5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:24px}
-.ba-tag{position:absolute;top:18px;font-family:var(--disp);font-weight:800;font-size:.8rem;padding:7px 16px;border-radius:999px;backdrop-filter:blur(6px);z-index:2;pointer-events:none}
-.ba-tag.b{right:18px;background:rgba(10,24,52,.72);color:#fff}
-.ba-tag.a{left:18px;background:rgba(255,255,255,.92);color:var(--navy)}
-.ba-hint{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);z-index:3;background:rgba(9,20,45,.75);color:#fff;font-size:.79rem;font-weight:600;padding:9px 18px;border-radius:999px;backdrop-filter:blur(6px);pointer-events:none;transition:opacity .45s;display:flex;align-items:center;gap:9px;white-space:nowrap}
-.ba-hint svg{width:16px;height:16px;stroke:#9DC0F0}
-.ba-hint.off{opacity:0}
-@media(max-width:900px){.ba .wrap{grid-template-columns:1fr}.ba-frame{aspect-ratio:4/4.4;max-width:480px;margin-inline:auto}}
-
-/* ---------- cases ---------- */
-.cases{background:var(--navy3);color:#fff;overflow:hidden}
-.cases .sec-head h2{color:#fff}
-.cases .sec-head p{color:#B9CCEE}
-.cases-track{display:flex;gap:22px;width:max-content;padding-inline:clamp(20px,4vw,48px)}
-.case{position:relative;width:min(340px,74vw);flex:none;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
-.case img{width:100%;aspect-ratio:4/4.7;object-fit:cover;transition:transform .7s var(--ease)}
-.case:hover img{transform:scale(1.06)}
-.case figcaption{position:absolute;inset-inline:0;bottom:0;padding:40px 20px 16px;background:linear-gradient(0deg,rgba(10,24,52,.85),transparent);font-size:.85rem;font-weight:600;color:#DCE8F9;display:flex;align-items:center;gap:8px}
-.case figcaption svg{width:15px;height:15px;stroke:var(--blue-l)}
-.cases-hint{display:flex;align-items:center;gap:10px;color:#7E9CCB;font-size:.84rem;margin-top:26px;padding-inline:clamp(20px,4vw,48px)}
-.cases-hint svg{width:17px;height:17px;stroke:#7E9CCB}
-@media(max-width:1023px){
-  .cases-track{overflow-x:auto;width:auto;scroll-snap-type:x mandatory;padding-bottom:14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-  .cases-track::-webkit-scrollbar{display:none}
-  .case{scroll-snap-align:start}
-}
-
-/* ---------- services ---------- */
-.services{background:var(--sky)}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.svc{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s}
-.svc:hover{transform:translateY(-7px);box-shadow:0 26px 48px -20px rgba(14,33,72,.3)}
-.svc .ph{aspect-ratio:16/10;overflow:hidden}
-.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
-.svc:hover .ph img{transform:scale(1.07)}
-.svc .tx{padding:20px 22px 24px}
-.svc h3{font-size:1.12rem;font-weight:700;color:var(--navy);margin-bottom:6px}
-.svc p{font-size:.88rem;color:var(--ink2);line-height:1.7}
-@media(max-width:900px){.svc-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
-
-/* ---------- tour ---------- */
-.tour{background:#fff}
-.tour .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(34px,5vw,72px);align-items:center}
-.tour-collage{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:16px}
-.tour-collage .t1{grid-row:1/3;border-radius:22px;overflow:hidden;box-shadow:0 28px 54px -22px rgba(14,33,72,.4)}
-.tour-collage .t1 img{height:100%;object-fit:cover}
-.tour-collage .t2,.tour-collage .t3{border-radius:18px;overflow:hidden;box-shadow:0 18px 38px -18px rgba(14,33,72,.35)}
-.tour-collage img{width:100%}
-.tour-list{display:flex;flex-direction:column;gap:16px;margin-top:26px}
-.tour-item{display:flex;gap:14px;align-items:flex-start}
-.tour-item .ic{width:44px;height:44px;border-radius:14px;background:var(--sky);display:grid;place-items:center;flex:none}
-.tour-item .ic svg{width:21px;height:21px;stroke:var(--blue)}
-.tour-item b{display:block;font-family:var(--disp);color:var(--navy);font-size:1rem}
-.tour-item span{color:var(--ink2);font-size:.9rem}
-@media(max-width:900px){.tour .wrap{grid-template-columns:1fr}}
-
-/* ---------- review quote ---------- */
-.review{background:linear-gradient(160deg,var(--navy3),var(--navy2));color:#fff;text-align:center;position:relative;overflow:hidden}
-.review::before{content:"”";position:absolute;top:-60px;right:6%;font-family:Georgia,serif;font-size:22rem;color:rgba(111,163,224,.09);line-height:1;pointer-events:none}
-.review .stars{display:flex;gap:5px;justify-content:center;margin-bottom:26px}
-.review .stars svg{width:24px;height:24px;fill:var(--star)}
-.review blockquote{direction:ltr;unicode-bidi:isolate;font-family:var(--disp);font-weight:700;font-size:clamp(1.3rem,2.8vw,2rem);line-height:1.7;max-width:820px;margin:0 auto 26px;color:#EAF2FD}
-.review .who{color:#8FB4E8;font-size:.92rem}
-.review .who b{color:#fff}
-.review .glink{display:inline-block;margin-top:22px;font-size:.95rem}
-
-/* ---------- visit ---------- */
-.visit{background:var(--sky)}
-.visit .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,4.5vw,64px);align-items:stretch}
-.visit-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(26px,3.5vw,42px);box-shadow:0 24px 50px -24px rgba(14,33,72,.22)}
-.visit-row{display:flex;gap:15px;padding:17px 0;border-bottom:1px solid var(--line);align-items:flex-start}
-.visit-row:last-of-type{border:none}
-.visit-row .ic{width:44px;height:44px;border-radius:14px;background:var(--sky);display:grid;place-items:center;flex:none}
-.visit-row .ic svg{width:21px;height:21px;stroke:var(--blue)}
-.visit-row b{display:block;font-family:var(--disp);color:var(--navy);font-size:1rem;margin-bottom:2px}
-.visit-row span,.visit-row a.lnk{color:var(--ink2);font-size:.93rem;line-height:1.65}
-.visit-row a.lnk{color:var(--blue);font-weight:600;border-bottom:1px dashed rgba(46,99,184,.4)}
-.hours{width:100%;font-size:.92rem}
-.hours div{display:flex;justify-content:space-between;padding:5px 0;color:var(--ink2)}
-.hours div b{font-family:var(--body);font-weight:600;color:var(--ink)}
-.hours .off{color:#C0392B;font-weight:600}
-.visit-ctas{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
-.btn-blue{background:var(--blue);color:#fff}
-.btn-blue:hover{background:var(--navy2);transform:translateY(-2px);box-shadow:0 14px 28px -10px rgba(46,99,184,.5)}
-.btn-ghost{border:1.5px solid var(--line);color:var(--navy);background:#fff}
-.btn-ghost:hover{border-color:var(--blue);transform:translateY(-2px)}
-.visit-visual{position:relative}
-.visit-visual .ph{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(14,33,72,.4);height:100%}
-.visit-visual .ph img{width:100%;height:100%;object-fit:cover}
-@media(max-width:900px){.visit .wrap{grid-template-columns:1fr}}
+/* ---------- desk (finale) ---------- */
+.desk{min-height:170vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:14vh 20px}
+.desk .in{max-width:700px;color:#fff}
+.desk .kicker{color:var(--blue-l);justify-content:center}
+.desk .kicker::before{background:var(--blue-l)}
+.desk h2{font-family:var(--disp);font-weight:900;font-size:clamp(2.2rem,5.6vw,3.8rem);letter-spacing:-.012em;margin-bottom:10px}
+.desk .sub{color:#B9CCEE;font-size:1rem;margin-bottom:5vh}
+.desk .tel{display:block;direction:ltr;font-family:var(--disp);font-weight:900;font-size:clamp(2.4rem,8vw,5rem);letter-spacing:.04em;color:#fff;text-shadow:0 0 44px rgba(111,163,224,.75),0 0 16px rgba(111,163,224,.5);margin-bottom:5vh;animation:glow 3.2s ease-in-out infinite}
+@keyframes glow{0%,100%{text-shadow:0 0 44px rgba(111,163,224,.75),0 0 16px rgba(111,163,224,.5)}50%{text-shadow:0 0 66px rgba(111,163,224,.95),0 0 22px rgba(111,163,224,.65)}}
+.doorplate{display:inline-block;background:rgba(9,20,45,.62);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(12px);border-radius:18px;padding:22px clamp(22px,4vw,40px);margin-bottom:5vh;text-align:start}
+.doorplate h3{font-family:var(--disp);font-size:.85rem;font-weight:700;color:var(--blue-l);margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.doorplate h3 svg{width:17px;height:17px;stroke:var(--blue-l)}
+.doorplate .row{display:flex;justify-content:space-between;gap:26px;padding:6px 0;font-size:.92rem;color:#DCE8F9}
+.doorplate .row b{font-weight:700;color:#fff;direction:ltr;unicode-bidi:isolate}
+.doorplate .row.closed span{color:#E08A8A}
+.doorplate .addr{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);font-size:.84rem;color:#A9BFE6}
+.doorplate .addr a{color:var(--blue-l);font-weight:700;border-bottom:1px dashed rgba(111,163,224,.5)}
+.desk .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:700;font-size:1rem;padding:16px 32px;border-radius:999px;transition:transform .3s var(--ease),box-shadow .3s}
+.btn svg{width:19px;height:19px}
+.btn-call{background:#fff;color:var(--ink)}
+.btn-call:hover{transform:translateY(-3px);box-shadow:0 18px 36px -12px rgba(255,255,255,.35)}
+.btn-wa{background:#25D366;color:#07301A}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 18px 36px -12px rgba(37,211,102,.5)}
 
 /* ---------- footer ---------- */
-footer{background:var(--navy3);color:#8FA5CC;padding:44px 0 110px;font-size:.86rem}
-footer .wrap{display:flex;flex-direction:column;gap:16px;align-items:center;text-align:center}
-footer .fb{display:flex;align-items:center;gap:10px}
-footer .fb img{width:36px;height:36px;border-radius:50%}
-footer .fb b{font-family:var(--disp);color:#fff;font-size:1rem}
-footer .demo{max-width:640px;line-height:1.8;color:#6E86B4;border-top:1px solid rgba(111,163,224,.15);padding-top:18px}
-footer .soc{display:flex;gap:14px}
-footer .soc a{width:40px;height:40px;border-radius:12px;background:rgba(111,163,224,.12);display:grid;place-items:center;transition:background .25s,transform .25s}
-footer .soc a:hover{background:rgba(111,163,224,.25);transform:translateY(-2px)}
-footer .soc svg{width:18px;height:18px;fill:#CFE0F6}
+footer{position:relative;z-index:1;background:#050D1F;color:#8FA5CC;padding:44px 20px 120px;font-size:.84rem;text-align:center}
+footer .fb{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:14px;color:#CFE0F6;font-family:var(--disp);font-weight:700}
+footer .fb img{width:34px;height:34px;border-radius:50%}
+footer .soc{display:flex;gap:12px;justify-content:center;margin-bottom:16px}
+footer .soc a{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;transition:background .3s}
+footer .soc a:hover{background:rgba(255,255,255,.16)}
+footer .soc svg{width:19px;height:19px;fill:#CFE0F6}
+footer .demo{max-width:560px;margin:0 auto;line-height:1.9}
 
 /* ---------- sticky mobile bar ---------- */
-.sticky-bar{position:fixed;bottom:0;inset-inline:0;z-index:80;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);backdrop-filter:blur(14px);box-shadow:0 -8px 30px rgba(14,33,72,.14)}
-.sticky-bar .btn{flex:1;justify-content:center;padding:14px}
-.sb-call{background:var(--blue);color:#fff}
-.sb-wa{background:#1EBE5D;color:#fff}
-@media(max-width:760px){.sticky-bar{display:flex} footer{padding-bottom:150px}}
+.sticky-bar{position:fixed;bottom:0;inset-inline:0;z-index:60;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,252,254,.94);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.sticky-bar .btn{flex:1;justify-content:center;padding:13px 10px;font-size:.92rem}
+.sticky-bar .sb-call{background:var(--blue);color:#fff}
+@media(max-width:900px){.sticky-bar{display:flex}}
 
+/* ---------- reduced motion / no-js fallback ---------- */
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
+  .stage{display:none}
+  .chapter{background-color:var(--night);background-size:cover;background-position:center;min-height:100vh}
+  #reception{background-image:linear-gradient(rgba(8,20,44,.45),rgba(8,20,44,.45)),url('a/s-reception.webp')}
+  #room{background-image:linear-gradient(rgba(8,20,44,.45),rgba(8,20,44,.45)),url('a/s-room.webp')}
+  #doctor{background-image:linear-gradient(rgba(8,20,44,.6),rgba(8,20,44,.6)),url('a/s-work.webp')}
+  .desk{background-image:linear-gradient(rgba(8,20,44,.66),rgba(8,20,44,.66)),url('a/hero-bg.webp')}
 }
 </style>
 </head>
 <body>
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 
-<div id="loader" aria-hidden="true"><div class="lg"><img src="a/logo.png" alt=""><span>DENTUM</span></div></div>
+<div class="loader" id="loader"><img src="a/logo.png" alt=""></div>
 
-<nav id="nav" aria-label="التنقل الرئيسي">
-  <div class="wrap">
-    <a class="brand" href="#top" translate="no">
-      <img src="a/logo.png" alt="شعار عيادة دنتوم">
-      <span class="bn"><b>DENTUM</b><small>دنتوم لطب الأسنان</small></span>
-    </a>
-    <div class="nav-links">
-      <a href="#proof">التقييمات</a>
-      <a href="#results">النتائج</a>
-      <a href="#services">الخدمات</a>
-      <a href="#clinic">العيادة</a>
-      <a href="#visit">الحجز والعنوان</a>
-    </div>
-    <div class="nav-cta">
-      <a class="btn btn-call" href="tel:+201028229622" aria-label="اتصل بالعيادة">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
-        <span>احجز مكالمة</span>
-      </a>
-    </div>
-  </div>
+<header class="mark">
+  <a class="brand-chip" href="#door"><img src="a/logo.png" alt="شعار دنتوم"><b>دنتوم لطب الأسنان</b></a>
+  <a class="phone-chip" href="tel:+201028229622">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+    <span>010 2822 9622</span>
+  </a>
+</header>
+
+<nav class="rail" id="rail" aria-label="محطات الجولة">
+  <a href="#door" data-ch="door"><span class="dot"></span><span class="lbl">الباب</span></a>
+  <a href="#reception" data-ch="reception"><span class="dot"></span><span class="lbl">الريسبشن</span></a>
+  <a href="#room" data-ch="room"><span class="dot"></span><span class="lbl">غرفة الكشف</span></a>
+  <a href="#doctor" data-ch="doctor"><span class="dot"></span><span class="lbl">الدكتور</span></a>
+  <a href="#mirror" data-ch="mirror"><span class="dot"></span><span class="lbl">المراية</span></a>
+  <a href="#smiles" data-ch="smiles"><span class="dot"></span><span class="lbl">الابتسامات</span></a>
+  <a href="#words" data-ch="words"><span class="dot"></span><span class="lbl">كلامهم</span></a>
+  <a href="#desk" data-ch="desk"><span class="dot"></span><span class="lbl">الحجز</span></a>
 </nav>
 
-<main id="main">
-<header class="hero" id="top">
-  <div class="hero-bg" aria-hidden="true"><img id="heroImg" src="a/hero-bg.webp" alt="" fetchpriority="high"></div>
-  <div class="hero-overlay" aria-hidden="true"></div>
-  <div class="hero-word" aria-hidden="true">DENTUM</div>
-  <div class="wrap hero-wrap">
-    <div class="hero-copy">
-      <span class="eyebrow"><i></i> عيادة أسنان في الإسماعيلية · تقييم 5.0 على جوجل</span>
-      <h1>
-        <span class="ln"><span>ابتسامة أصحّ.</span></span>
-        <span class="ln"><span class="grad">ثقة أكبر.</span></span>
-      </h1>
-      <p class="sub">عيادة <b>دنتوم</b> لطب الأسنان مع <b>د. محمد طنطاوي</b> — 124 تقييم على جوجل ماب، <b>كلها 5 نجوم</b>. من أول مكالمة لحد ما تبص في المراية، هتعرف ليه الناس بتيجي هنا.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-hero-call" href="tel:+201028229622">
+<div class="stage" id="stage" aria-hidden="true">
+  <div class="scene" data-scene="door"><div class="door-sign" id="doorSign"><img src="a/sign.webp" alt=""></div></div>
+  <div class="scene" data-scene="reception"><img class="bg" src="a/s-reception.webp" alt="" style="object-position:50% 28%"></div>
+  <div class="scene" data-scene="room"><img class="bg" src="a/s-room.webp" alt="" style="object-position:50% 62%"></div>
+  <div class="scene" data-scene="work"><div class="work-mood"><img src="a/logo.png" alt=""></div></div>
+  <div class="scene" data-scene="night"><img class="bg" src="a/hero-bg.webp" alt="" style="object-position:50% 40%"></div>
+</div>
+
+<main>
+
+  <section class="chapter" id="door" data-rail="door">
+    <div class="cap">
+      <div class="en">Healthier Smiles, Greater Confidence</div>
+      <h1 class="ar">دي أول زيارة لعيادة دنتوم.<br>من غير ما تتحرك من مكانك.</h1>
+      <p>عيادة د. محمد طنطاوي في الإسماعيلية — تقييم 5.0 من 124 تقييم حقيقي على جوجل ماب. انزل خطوة خطوة، وشوف المكان بنفسك قبل ما تحجز.</p>
+      <span class="cue">انزل<i></i></span>
+    </div>
+  </section>
+
+  <section class="chapter" id="reception" data-rail="reception">
+    <div class="plate">
+      <div class="kicker">أول ما تدخل</div>
+      <h2>الريسبشن</h2>
+      <p>مكان نضيف وهادي، مستنيّك من 4:30 العصر. والتقييم معلّق على الحيطة مش محتاجين يقولوه.</p>
+      <div class="notes">
+        <span class="note"><b>★ 5.0</b> تقييم العيادة على جوجل ماب</span>
+        <span class="note"><b>124</b> تقييم حقيقي — كلهم 5 نجوم</span>
+      </div>
+      <span class="notes-src">من صفحة العيادة الرسمية على جوجل ماب</span>
+    </div>
+  </section>
+
+  <section class="chapter" id="room" data-rail="room">
+    <div class="plate">
+      <div class="kicker">جوّه العيادة</div>
+      <h2>غرفة الكشف</h2>
+      <p>النضافة والتعقيم هنا مش دعاية — دي أكتر حاجتين المرضى بيكتبوا عنهم في التقييمات.</p>
+      <div class="notes">
+        <span class="note">نظافة العيادة <b>×25</b></span>
+        <span class="note">نظافة المكان <b>×21</b></span>
+        <span class="note">التعقيم <b>×14</b></span>
+      </div>
+      <span class="notes-src">عدد مرات ذكرها المرضى في ملخص تقييمات جوجل</span>
+    </div>
+  </section>
+
+  <section class="chapter" id="doctor" data-rail="doctor">
+    <div class="plate dark">
+      <div class="kicker">اللي هيبقى مسؤول عن ابتسامتك</div>
+      <h2>د. محمد طنطاوي</h2>
+      <p>مش إحنا اللي بنتكلم — دي صفات اتكررت في تقييمات المرضى لحد ما بقت لقب.</p>
+      <div class="notes">
+        <span class="note">دكتور ماهر <b>×35</b></span>
+        <span class="note">دكتور محترم <b>×13</b></span>
+        <span class="note">لمسة هادية <b>×3</b></span>
+      </div>
+      <span class="notes-src">من ملخص تقييمات جوجل للعيادة</span>
+    </div>
+  </section>
+
+  <section class="mirror" id="mirror" data-rail="mirror">
+    <div class="frame" id="baFrame" role="slider" aria-label="مقارنة قبل وبعد" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+      <img src="a/case-after.webp" alt="ابتسامة بعد العلاج">
+      <img class="before" src="a/case-before.webp" alt="ابتسامة قبل العلاج">
+      <div class="handle"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M8 7l-4 5 4 5M16 7l4 5-4 5"/></svg></div>
+    </div>
+    <span class="tag b">قبل</span>
+    <span class="tag a">بعد</span>
+    <div class="title">
+      <div class="kicker">المراية</div>
+      <h2>لحظة الحقيقة</h2>
+      <p>اسحب بنفسك وشوف الفرق — حالة حقيقية من صور العيادة المنشورة.</p>
+    </div>
+    <span class="hint" id="baHint"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M8 7l-4 5 4 5M16 7l4 5-4 5"/></svg>اسحب للمقارنة</span>
+    <span class="src">صورة حقيقية منشورة باسم العيادة</span>
+  </section>
+
+  <section class="smiles" id="smiles" data-rail="smiles">
+    <div class="head">
+      <div class="kicker">حيطة الابتسامات</div>
+      <h2>شغل حقيقي، من غير فلاتر</h2>
+      <p>كل صورة هنا حالة اتعملت في العيادة واتنشرت على صفحتهم — قبلها وبعدها.</p>
+    </div>
+    <div class="wall" id="wall">
+      <figure style="--rot:-2deg;--ar:4/4.6" data-speed="-30"><img src="a/c1.webp" alt="حالة قبل وبعد" loading="lazy" decoding="async"><figcaption>حالة ٠١</figcaption></figure>
+      <figure style="--rot:1.5deg;--ar:4/3.4" data-speed="24"><img src="a/c2.webp" alt="حالة قبل وبعد" loading="lazy" decoding="async"><figcaption>حالة ٠٢</figcaption></figure>
+      <figure style="--rot:-1deg;--ar:4/4.9" data-speed="-18"><img src="a/c3.webp" alt="حالة قبل وبعد" loading="lazy" decoding="async"><figcaption>حالة ٠٣</figcaption></figure>
+      <figure style="--rot:2deg;--ar:4/4.2" data-speed="34"><img src="a/c4.webp" alt="حالة قبل وبعد" loading="lazy" decoding="async"><figcaption>حالة ٠٤</figcaption></figure>
+      <figure style="--rot:1.6deg;--ar:4/4.7" data-speed="28"><img src="a/c5.webp" alt="حالة قبل وبعد" loading="lazy" decoding="async"><figcaption>حالة ٠٥</figcaption></figure>
+      <figure style="--rot:-1.8deg;--ar:4/3.8" data-speed="-26"><img src="a/c6.webp" alt="حالة قبل وبعد" loading="lazy" decoding="async"><figcaption>حالة ٠٦</figcaption></figure>
+      <figure style="--rot:1.2deg;--ar:4/5" data-speed="-38"><img src="a/c7.webp" alt="حالة قبل وبعد" loading="lazy" decoding="async"><figcaption>حالة ٠٧</figcaption></figure>
+      <figure style="--rot:-1.4deg;--ar:4/4.1" data-speed="20"><img src="a/c8.webp" alt="حالة قبل وبعد" loading="lazy" decoding="async"><figcaption>حالة ٠٨</figcaption></figure>
+    </div>
+    <p class="foot">من شغلهم المنشور: <b>زراعة · تركيبات · تبييض · حشو تجميلي · علاج عصب · تنظيف جير · خلع</b></p>
+  </section>
+
+  <section class="words" id="words" data-rail="words">
+    <div class="q-mark">&rdquo;</div>
+    <div class="in">
+      <div class="stat"><span class="n">124</span><span class="t">تقييم على جوجل ماب — كله 5 نجوم. مفيش ولا واحد أقل.</span></div>
+      <blockquote dir="ltr" lang="en">&ldquo;Amazing experience! Very professional staff, great service, and excellent teeth whitening results. Definitely recommend this clinic!&rdquo;</blockquote>
+      <div class="who"><b>Mobdy</b> — تقييم حقيقي من زوّار العيادة على جوجل ماب</div>
+      <a class="glink" href="https://www.google.com/maps/search/?api=1&query=Dr.+Mohamed+Tantawy&query_place_id=ChIJW7WGKoFZ-BQROVQ6Mgv8r1s" target="_blank" rel="noopener">اقرأ كل الـ 124 تقييم على جوجل</a>
+    </div>
+  </section>
+
+  <section class="chapter desk" id="desk" data-rail="desk">
+    <div class="in">
+      <div class="kicker">آخر محطة</div>
+      <h2>خلصت الجولة.<br>الباب مفتوح.</h2>
+      <p class="sub">العيادة شغالة معظم أيام الأسبوع لحد 11 بالليل — كلمتين وتحجز كشفك.</p>
+      <a class="tel" href="tel:+201028229622">010 2822 9622</a>
+      <div class="doorplate">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>مواعيد العيادة</h3>
+        <div class="row"><span>السبت — الأربعاء</span><b>4:30 PM — 11:00 PM</b></div>
+        <div class="row"><span>الخميس</span><b>3:30 PM — 9:30 PM</b></div>
+        <div class="row closed"><span>الجمعة</span><b>مغلق</b></div>
+        <div class="addr">58 شارع صلاح سالم، الإسماعيلية 1 — كود الموقع: H7Q8+26 · <a href="https://www.google.com/maps/search/?api=1&query=Dr.+Mohamed+Tantawy&query_place_id=ChIJW7WGKoFZ-BQROVQ6Mgv8r1s" target="_blank" rel="noopener">افتح الاتجاهات</a></div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-call" href="tel:+201028229622">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
-          اتصل واحجز كشفك
+          اتصل دلوقتي
         </a>
-        <a class="btn btn-hero-wa" href="https://wa.me/201028229622" target="_blank" rel="noopener">
+        <a class="btn btn-wa" href="https://wa.me/201028229622" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4"/></svg>
           واتساب
         </a>
       </div>
-      <div class="rate-row">
-        <span class="stars" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-        </span>
-        <span class="rt"><b>5.0</b> من <b>124</b> تقييم حقيقي</span>
-        <a class="glink" href="https://www.google.com/maps/search/?api=1&query=Dr.+Mohamed+Tantawy&query_place_id=ChIJW7WGKoFZ-BQROVQ6Mgv8r1s" target="_blank" rel="noopener">شوفها على جوجل ماب</a>
-      </div>
     </div>
-  </div>
-  <div class="scroll-hint" aria-hidden="true">
-    <span>اسكرول</span>
-    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 4v14M6 12l6 6 6-6"/></svg>
-  </div>
-</header>
+  </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="mq-track">
-    <span>زراعة الأسنان <i>✦</i> تبييض <i>✦</i> تنظيف الجير <i>✦</i> علاج العصب <i>✦</i> تركيبات وتيجان <i>✦</i> خلع ضرس العقل <i>✦</i> حشو تجميلي <i>✦</i> 5.0 على جوجل <i>✦</i></span>
-    <span>زراعة الأسنان <i>✦</i> تبييض <i>✦</i> تنظيف الجير <i>✦</i> علاج العصب <i>✦</i> تركيبات وتيجان <i>✦</i> خلع ضرس العقل <i>✦</i> حشو تجميلي <i>✦</i> 5.0 على جوجل <i>✦</i></span>
-  </div>
-</div>
-
-<section class="proof" id="proof">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="kicker">الدليل قبل الكلام</span>
-      <h2>124 مريض قيّموا العيادة. كله 5 نجوم.</h2>
-      <p>مش احنا اللي بنقول — ده ملخص صفحة العيادة على جوجل ماب، ودي أكتر الحاجات اللي الناس بتذكرها في تقييماتها.</p>
-    </div>
-    <div class="proof-grid">
-      <div class="stat rise"><b><span data-count="5.0" data-dec="1">0</span><span class="u">★</span></b><span>تقييم العيادة على جوجل ماب</span></div>
-      <div class="stat rise"><b><span data-count="124">0</span></b><span>تقييم حقيقي من زوّار العيادة</span></div>
-      <div class="stat rise"><b><span data-count="100">0</span><span class="u">%</span></b><span>من التقييمات بخمس نجوم كاملة</span></div>
-    </div>
-    <div class="topics">
-      <span class="topic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 4.9 5.6.8-4 4 .9 5.6-4.9-2.6L7 18.3l.9-5.6-4-4 5.6-.8z"/></svg>دكتور ماهر <b>×35</b></span>
-      <span class="topic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 4.9 5.6.8-4 4 .9 5.6-4.9-2.6L7 18.3l.9-5.6-4-4 5.6-.8z"/></svg>نظافة العيادة <b>×25</b></span>
-      <span class="topic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 4.9 5.6.8-4 4 .9 5.6-4.9-2.6L7 18.3l.9-5.6-4-4 5.6-.8z"/></svg>نظافة المكان <b>×21</b></span>
-      <span class="topic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 4.9 5.6.8-4 4 .9 5.6-4.9-2.6L7 18.3l.9-5.6-4-4 5.6-.8z"/></svg>التعقيم <b>×14</b></span>
-      <span class="topic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 4.9 5.6.8-4 4 .9 5.6-4.9-2.6L7 18.3l.9-5.6-4-4 5.6-.8z"/></svg>دكتور محترم <b>×13</b></span>
-      <span class="topic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 4.9 5.6.8-4 4 .9 5.6-4.9-2.6L7 18.3l.9-5.6-4-4 5.6-.8z"/></svg>لمسة هادية <b>×3</b></span>
-    </div>
-  </div>
-</section>
-
-<section class="ba dark" id="results">
-  <div class="wrap">
-    <div class="ba-copy">
-      <span class="kicker" style="color:var(--blue-l)">قبل وبعد — بإيدك</span>
-      <h2>اسحب وشوف <em>الفرق</em> بنفسك</h2>
-      <p>دي حالة حقيقية اتعملت في العيادة، من الصور المنشورة على صفحة دنتوم على جوجل ماب. حرّك المؤشر يمين وشمال وقارن الابتسامة قبل وبعد.</p>
-      <div class="ba-note">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
-        كل صور النتائج في الصفحة دي حالات حقيقية منشورة باسم العيادة، مش صور جاهزة.
-      </div>
-    </div>
-    <div class="ba-stage">
-      <div class="ba-frame" id="baFrame" role="slider" aria-label="مقارنة قبل وبعد" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
-        <img src="a/case-after.webp" alt="ابتسامة المريض بعد العلاج">
-        <img class="ba-before" src="a/case-before.webp" alt="ابتسامة المريض قبل العلاج">
-        <span class="ba-tag b">قبل</span>
-        <span class="ba-tag a">بعد</span>
-        <div class="ba-handle"></div>
-        <span class="ba-hint" id="baHint"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M8 7l-4 5 4 5M16 7l4 5-4 5"/></svg>اسحب للمقارنة</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="cases" id="cases">
-  <div class="wrap sec-head">
-    <span class="kicker" style="color:var(--blue-l)">حالات من العيادة</span>
-    <h2>ابتسامات طلعت من هنا</h2>
-    <p>نتائج حقيقية لمرضى حقيقيين — زراعة، تبييض، تركيبات وتجميل. الصور منشورة على صفحة العيادة الرسمية.</p>
-  </div>
-  <div class="cases-pin">
-    <div class="cases-track" id="casesTrack">
-      <figure class="case"><img src="a/c1.webp" alt="حالة قبل وبعد — تجميل ابتسامة" loading="lazy" decoding="async"><figcaption><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>تجميل ابتسامة</figcaption></figure>
-      <figure class="case"><img src="a/c2.webp" alt="حالة قبل وبعد — تبييض" loading="lazy" decoding="async"><figcaption><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>تبييض الأسنان</figcaption></figure>
-      <figure class="case"><img src="a/c3.webp" alt="حالة قبل وبعد — ابتسامة كاملة" loading="lazy" decoding="async"><figcaption><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>تأهيل ابتسامة</figcaption></figure>
-      <figure class="case"><img src="a/c4.webp" alt="حالة قبل وبعد — تركيبات" loading="lazy" decoding="async"><figcaption><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>تركيبات ثابتة</figcaption></figure>
-      <figure class="case"><img src="a/c5.webp" alt="حالة قبل وبعد — تيجان" loading="lazy" decoding="async"><figcaption><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>تيجان وتغطية</figcaption></figure>
-      <figure class="case"><img src="a/c6.webp" alt="حالة قبل وبعد — علاج تسوس" loading="lazy" decoding="async"><figcaption><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>علاج وترميم</figcaption></figure>
-      <figure class="case"><img src="a/c7.webp" alt="حالة قبل وبعد — ابتسامة" loading="lazy" decoding="async"><figcaption><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>ابتسامة جديدة</figcaption></figure>
-      <figure class="case"><img src="a/c8.webp" alt="حالة قبل وبعد — ثقة أكبر" loading="lazy" decoding="async"><figcaption><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>ابتسامة أصح، ثقة أكبر</figcaption></figure>
-    </div>
-  </div>
-  <div class="cases-hint">
-    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
-    كمّل سكرول — الصور بتمشي معاك
-  </div>
-</section>
-
-<section class="services" id="services">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="kicker">الخدمات</span>
-      <h2>كل اللي سنانك محتاجاه في مكان واحد</h2>
-      <p>من التنظيف الدوري للزراعة الكاملة — بنفس المعايير اللي الناس بتمدح فيها على جوجل.</p>
-    </div>
-    <div class="svc-grid">
-      <article class="svc rise"><div class="ph"><img src="a/svc-implant.webp" alt="زراعة الأسنان — أشعة قبل وبعد" loading="lazy" decoding="async"></div><div class="tx"><h3>زراعة الأسنان</h3><p>تعويض دائم للأسنان المفقودة بثبات يشبه الطبيعي.</p></div></article>
-      <article class="svc rise"><div class="ph"><img src="a/svc-whiten.webp" alt="تبييض الأسنان — قبل وبعد" loading="lazy" decoding="async"></div><div class="tx"><h3>تبييض الأسنان</h3><p>درجة أفتح وابتسامة أنضف من أول جلسة.</p></div></article>
-      <article class="svc rise"><div class="ph"><img src="a/svc-crown.webp" alt="تركيبات وتيجان — قبل وبعد" loading="lazy" decoding="async"></div><div class="tx"><h3>تركيبات وتيجان</h3><p>تغطية وتعويض بشكل طبيعي ولون مطابق لأسنانك.</p></div></article>
-      <article class="svc rise"><div class="ph"><img src="a/svc-endo.webp" alt="علاج العصب — أشعة" loading="lazy" decoding="async"></div><div class="tx"><h3>علاج العصب (الجذور)</h3><p>إنقاذ السن بدل خلعه، بجلسات مريحة ودقيقة.</p></div></article>
-      <article class="svc rise"><div class="ph"><img src="a/svc-fill.webp" alt="حشو تجميلي — قبل وبعد" loading="lazy" decoding="async"></div><div class="tx"><h3>حشو وترميم تجميلي</h3><p>علاج التسوس والكسور بخامات بلون السن الطبيعي.</p></div></article>
-      <article class="svc rise"><div class="ph"><img src="a/svc-extract.webp" alt="خلع ضرس العقل — أشعة" loading="lazy" decoding="async"></div><div class="tx"><h3>خلع ضرس العقل</h3><p>خلع آمن حتى للحالات المدفونة، بدون ألم يُذكر.</p></div></article>
-    </div>
-  </div>
-</section>
-
-<section class="tour" id="clinic">
-  <div class="wrap">
-    <div class="tour-collage">
-      <div class="t1"><img id="tourImg1" src="a/room.webp" alt="غرفة العلاج بعيادة دنتوم" loading="lazy" decoding="async"></div>
-      <div class="t2"><img id="tourImg2" src="a/reception.webp" alt="منطقة الاستقبال بالعيادة" loading="lazy" decoding="async"></div>
-      <div class="t3"><img id="tourImg3" src="a/sign.webp" alt="لافتة عيادة دنتوم" loading="lazy" decoding="async"></div>
-    </div>
-    <div>
-      <div class="sec-head">
-        <span class="kicker">جوّه العيادة</span>
-        <h2>مكان يطمنّك قبل ما الدكتور يبدأ</h2>
-        <p>عيادة دنتوم — د. محمد طنطاوي، 58 شارع صلاح سالم بالإسماعيلية. الصور دي حقيقية من العيادة نفسها، مش كتالوج.</p>
-      </div>
-      <div class="tour-list">
-        <div class="tour-item rise">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 4.9 5.6.8-4 4 .9 5.6-4.9-2.6L7 18.3l.9-5.6-4-4 5.6-.8z"/></svg></span>
-          <div><b>نظافة وتعقيم بشهادة المرضى</b><span>"النظافة" و"التعقيم" من أكتر الكلمات في تقييمات جوجل — 39 ذِكر.</span></div>
-        </div>
-        <div class="tour-item rise">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
-          <div><b>حجز مباشر من غير وسيط</b><span>مكالمة أو رسالة واتساب على رقم العيادة وانت محجوز.</span></div>
-        </div>
-        <div class="tour-item rise">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-          <div><b>مواعيد مسائية تناسب شغلك</b><span>العيادة شغالة من العصر لحد 11 بالليل معظم أيام الأسبوع.</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="review" id="review">
-  <div class="wrap">
-    <div class="stars" aria-hidden="true">
-      <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-      <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-      <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-      <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-      <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26 6.6.72-4.9 4.55 1.35 6.47L12 16.9 6.05 20l1.35-6.47L2.5 8.98l6.6-.72z"/></svg>
-    </div>
-    <blockquote dir="ltr" lang="en">&ldquo;Amazing experience! Very professional staff, great service, and excellent teeth whitening results. Definitely recommend this clinic!&rdquo;</blockquote>
-    <p class="who">تقييم حقيقي من <b>Mobdy</b> — على جوجل ماب منذ أسابيع</p>
-    <a class="glink" href="https://www.google.com/maps/search/?api=1&query=Dr.+Mohamed+Tantawy&query_place_id=ChIJW7WGKoFZ-BQROVQ6Mgv8r1s" target="_blank" rel="noopener">اقرأ كل الـ 124 تقييم على جوجل</a>
-  </div>
-</section>
-
-<section class="visit" id="visit">
-  <div class="wrap">
-    <div class="visit-card">
-      <div class="sec-head" style="margin-bottom:10px">
-        <span class="kicker">الحجز والعنوان</span>
-        <h2>احجز كشفك النهاردة</h2>
-      </div>
-      <div class="visit-row">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
-        <div><b>التليفون والواتساب</b><a class="lnk tel" href="tel:+201028229622">010 2822 9622</a></div>
-      </div>
-      <div class="visit-row">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <div><b>العنوان</b><span>58 شارع صلاح سالم، الإسماعيلية 1، محافظة الإسماعيلية · كود الموقع: <span class="tel">H7Q8+26</span></span><br><a class="lnk" href="https://www.google.com/maps/search/?api=1&query=Dr.+Mohamed+Tantawy&query_place_id=ChIJW7WGKoFZ-BQROVQ6Mgv8r1s" target="_blank" rel="noopener">افتح الاتجاهات على جوجل ماب</a></div>
-      </div>
-      <div class="visit-row">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-        <div style="flex:1"><b>المواعيد</b>
-          <div class="hours">
-            <div><span>السبت — الأربعاء</span><b>4:30 — 11:00 مساءً</b></div>
-            <div><span>الخميس</span><b>3:30 — 9:30 مساءً</b></div>
-            <div><span>الجمعة</span><b class="off">مغلق</b></div>
-          </div>
-        </div>
-      </div>
-      <div class="visit-ctas">
-        <a class="btn btn-blue" href="tel:+201028229622">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
-          اتصل دلوقتي
-        </a>
-        <a class="btn btn-ghost" href="https://wa.me/201028229622" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4"/></svg>
-          ابعت واتساب
-        </a>
-      </div>
-    </div>
-    <div class="visit-visual">
-      <div class="ph"><img src="a/visit-post.webp" alt="منشور عيادة دنتوم الرسمي" loading="lazy" decoding="async"></div>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="fb"><img src="a/logo.png" alt=""><b>DENTUM · دنتوم لطب الأسنان</b></div>
-    <div class="soc">
-      <a href="https://www.facebook.com/share/1B8nGCRYqw/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="صفحة العيادة على فيسبوك"><svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/></svg></a>
-      <a href="https://www.google.com/maps/search/?api=1&query=Dr.+Mohamed+Tantawy&query_place_id=ChIJW7WGKoFZ-BQROVQ6Mgv8r1s" target="_blank" rel="noopener" aria-label="العيادة على جوجل ماب"><svg viewBox="0 0 24 24" fill="none" stroke="#CFE0F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
-    </div>
-    <p class="demo">موقع تجريبي (ديمو) أُعدّ كعرض تصميمي لعيادة دنتوم — د. محمد طنطاوي. كل البيانات والصور والتقييمات من صفحة العيادة الرسمية على جوجل ماب، ولا يمثّل هذا الموقع قناة رسمية للعيادة.</p>
+  <div class="fb"><img src="a/logo.png" alt=""><b>DENTUM · دنتوم لطب الأسنان</b></div>
+  <div class="soc">
+    <a href="https://www.facebook.com/share/1B8nGCRYqw/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="صفحة العيادة على فيسبوك"><svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/></svg></a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Dr.+Mohamed+Tantawy&query_place_id=ChIJW7WGKoFZ-BQROVQ6Mgv8r1s" target="_blank" rel="noopener" aria-label="العيادة على جوجل ماب"><svg viewBox="0 0 24 24" fill="none" stroke="#CFE0F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
   </div>
+  <p class="demo">موقع تجريبي (ديمو) أُعدّ كعرض تصميمي لعيادة دنتوم — د. محمد طنطاوي. كل البيانات والصور والتقييمات من صفحة العيادة الرسمية على جوجل ماب، ولا يمثّل هذا الموقع قناة رسمية للعيادة.</p>
 </footer>
 
 <div class="sticky-bar">
-  <a class="btn sb-call" href="tel:+201028229622">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
-    اتصل
-  </a>
-  <a class="btn sb-wa" href="https://wa.me/201028229622" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4"/></svg>
-    واتساب
-  </a>
+  <a class="btn sb-call" href="tel:+201028229622">اتصل</a>
+  <a class="btn btn-wa" href="https://wa.me/201028229622" target="_blank" rel="noopener">واتساب</a>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 (function(){
-"use strict";
-var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var loader = document.getElementById('loader');
+  window.addEventListener('load', function(){ setTimeout(function(){ loader.classList.add('off'); }, 350); });
+  setTimeout(function(){ loader.classList.add('off'); }, 2600);
 
-/* loader */
-window.addEventListener('load', function(){
-  setTimeout(function(){ document.getElementById('loader').classList.add('done'); }, reduced ? 50 : 700);
-});
-
-/* nav: solid + hide on scroll down */
-var nav = document.getElementById('nav'), lastY = 0;
-window.addEventListener('scroll', function(){
-  var y = window.scrollY;
-  nav.classList.toggle('solid', y > 40);
-  if (y > 400 && y > lastY + 4) nav.classList.add('hide');
-  else if (y < lastY - 4) nav.classList.remove('hide');
-  lastY = y;
-}, {passive:true});
-
-/* before/after slider */
-var frame = document.getElementById('baFrame');
-if (frame){
-  var pos = 50, dragging = false, autoTween = null;
-  function setPos(p){
-    pos = Math.max(2, Math.min(98, p));
-    frame.style.setProperty('--pos', pos + '%');
-    frame.setAttribute('aria-valuenow', Math.round(pos));
-  }
-  function fromEvent(e){
-    var r = frame.getBoundingClientRect();
-    var x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
-    setPos(x / r.width * 100);
-  }
-  function stopAuto(){ if (autoTween){ autoTween.kill(); autoTween = null; } }
-  frame.addEventListener('pointerdown', function(e){ dragging = true; stopAuto(); var h=document.getElementById('baHint'); if(h) h.classList.add('off'); frame.setPointerCapture(e.pointerId); fromEvent(e); });
-  frame.addEventListener('pointermove', function(e){ if (dragging) fromEvent(e); });
-  ['pointerup','pointercancel'].forEach(function(ev){ frame.addEventListener(ev, function(){ dragging = false; }); });
-  frame.addEventListener('keydown', function(e){
-    if (e.key === 'ArrowLeft'){ stopAuto(); setPos(pos + 4); e.preventDefault(); }
-    if (e.key === 'ArrowRight'){ stopAuto(); setPos(pos - 4); e.preventDefault(); }
-  });
-  window.__baSet = setPos; window.__baStart = function(){ if (!reduced && window.gsap){ autoTween = gsap.fromTo(frame, {'--pos':'12%'}, {'--pos':'68%', duration:2.2, ease:'power2.inOut', onUpdate:function(){ frame.setAttribute('aria-valuenow', Math.round(parseFloat(getComputedStyle(frame).getPropertyValue('--pos')))); }}); } else { setPos(50); } };
-}
-
-/* counters */
-function animateCounters(){
-  document.querySelectorAll('[data-count]').forEach(function(el){
-    var target = parseFloat(el.dataset.count), dec = parseInt(el.dataset.dec || '0', 10);
-    var obj = {v:0};
-    gsap.to(obj, {v:target, duration:1.8, ease:'power2.out',
-      scrollTrigger:{trigger:el, start:'top 88%', once:true},
-      onUpdate:function(){ el.textContent = obj.v.toFixed(dec); }});
-  });
-}
-
-document.addEventListener('DOMContentLoaded', function(){
-  if (!window.gsap){
-    document.querySelectorAll('.hero h1 .ln>span').forEach(function(s){ s.style.transform='none'; });
-    return;
-  }
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!window.gsap || reduced){ document.getElementById('stage').style.display = 'none'; staticFallback(); railInit(); sliderInit(true); return; }
   gsap.registerPlugin(ScrollTrigger);
 
-  if (!reduced){
-    /* hero entrance */
-    var tl = gsap.timeline({delay:.75, defaults:{ease:'power3.out'}});
-    tl.from('.eyebrow', {y:16, opacity:0, duration:.7})
-      .to('.hero h1 .ln>span', {y:0, filter:'blur(0px)', duration:1.2, stagger:.16}, '-=.35')
-      .from('.hero .sub', {y:26, opacity:0, duration:.85}, '-=.7')
-      .from('.hero-ctas .btn', {y:22, opacity:0, duration:.7, stagger:.1}, '-=.6')
-      .from('.rate-row', {opacity:0, y:16, scale:.96, duration:.75}, '-=.45')
-      .from('.scroll-hint', {opacity:0, duration:.9}, '-=.3');
-    /* slow ken burns */
-    gsap.fromTo('#heroImg', {scale:1.18}, {scale:1.05, duration:16, ease:'none', repeat:-1, yoyo:true});
-    /* hero scroll-out parallax */
-    gsap.to('.hero-wrap', {y:-70, opacity:.15, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
-    gsap.to('.hero-bg img', {yPercent:10, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
+  /* scene engine: each walk chapter fades its scene in over the previous */
+  var walk = [
+    {ch:'reception', sc:'reception'},
+    {ch:'room',      sc:'room'},
+    {ch:'doctor',    sc:'work'},
+    {ch:'desk',      sc:'night'}
+  ];
+  walk.forEach(function(w){
+    var scene = document.querySelector('.scene[data-scene="' + w.sc + '"]');
+    var trig = document.getElementById(w.ch);
+    gsap.fromTo(scene, {opacity:0}, {opacity:1, ease:'none',
+      scrollTrigger:{trigger:trig, start:'top 70%', end:'top 25%', scrub:true}});
+    var img = scene.querySelector('.bg');
+    if (img) gsap.fromTo(img, {scale:1.13}, {scale:1.02, ease:'none',
+      scrollTrigger:{trigger:trig, start:'top bottom', end:'bottom top', scrub:true}});
+  });
+  /* door sign lights up while arriving */
+  gsap.fromTo('#doorSign', {filter:'brightness(.38) saturate(.9)'}, {filter:'brightness(1) saturate(1)', ease:'none',
+    scrollTrigger:{trigger:'#door', start:'top 70%', end:'top -20%', scrub:true}});
 
-    /* section reveals */
-    gsap.utils.toArray('.rise').forEach(function(el){
-      gsap.from(el, {y:36, opacity:0, duration:.9, ease:'power3.out',
-        scrollTrigger:{trigger:el, start:'top 90%', once:true}});
+  /* caption plates rise once */
+  gsap.utils.toArray('.plate, #door .cap, .smiles .head, .smiles .foot, .words .in > *, .desk .in > *').forEach(function(el, i){
+    gsap.from(el, {y:44, opacity:0, duration:1.05, ease:'power3.out',
+      scrollTrigger:{trigger:el, start:'top 62%', once:true}});
+  });
+  /* collage figures drift at different speeds */
+  gsap.utils.toArray('#wall figure').forEach(function(fig){
+    var sp = parseFloat(fig.getAttribute('data-speed') || 0);
+    gsap.fromTo(fig, {y:-sp}, {y:sp, ease:'none',
+      scrollTrigger:{trigger:'.wall', start:'top bottom', end:'bottom top', scrub:true}});
+  });
+  /* mirror auto-nudge on first enter */
+  ScrollTrigger.create({trigger:'#mirror', start:'top 55%', once:true, onEnter:function(){ if (window.__baStart) window.__baStart(); }});
+
+  railInit();
+  sliderInit(false);
+
+  function staticFallback(){
+    document.querySelectorAll('.chapter').forEach(function(c){
+      var map = {reception:'a/s-reception.webp', room:'a/s-room.webp', doctor:'a/s-work.webp', desk:'a/hero-bg.webp'};
+      var id = c.id;
+      if (map[id]){ c.style.backgroundImage = 'linear-gradient(rgba(8,20,44,.5),rgba(8,20,44,.5)),url(' + map[id] + ')'; c.style.backgroundSize = 'cover'; c.style.backgroundPosition = 'center'; c.style.minHeight = '100vh'; }
+      else if (id === 'door'){ c.style.minHeight = '100vh'; }
     });
-    gsap.utils.toArray('.sec-head').forEach(function(el){
-      gsap.from(el, {y:30, opacity:0, duration:.9, ease:'power3.out',
-        scrollTrigger:{trigger:el, start:'top 86%', once:true}});
-    });
-    gsap.utils.toArray('.topic').forEach(function(el, i){
-      gsap.from(el, {scale:.8, opacity:0, duration:.55, delay:i*.06, ease:'back.out(1.6)',
-        scrollTrigger:{trigger:'.topics', start:'top 90%', once:true}});
-    });
-
-    /* before/after auto sweep on first view */
-    ScrollTrigger.create({trigger:'#baFrame', start:'top 75%', once:true, onEnter:function(){ if (window.__baStart) window.__baStart(); }});
-
-    /* cases: pinned horizontal scroll on desktop */
-    ScrollTrigger.matchMedia({
-      '(min-width: 1024px)': function(){
-        var track = document.getElementById('casesTrack');
-        var getX = function(){ return (track.scrollWidth - window.innerWidth + 48); };
-        gsap.to(track, {x:getX, ease:'none',
-          scrollTrigger:{trigger:'.cases', start:'top top', end:function(){ return '+=' + (track.scrollWidth - window.innerWidth + 200); },
-            pin:true, scrub:1, invalidateOnRefresh:true, anticipatePin:1}});
-      }
-    });
-
-    /* tour parallax */
-    gsap.to('#tourImg1', {yPercent:-7, ease:'none', scrollTrigger:{trigger:'.tour-collage', start:'top bottom', end:'bottom top', scrub:1.2}});
-    gsap.from('#tourImg2', {yPercent:10, ease:'none', scrollTrigger:{trigger:'.tour-collage', start:'top bottom', end:'bottom top', scrub:1.4}});
-    gsap.from('#tourImg3', {yPercent:16, ease:'none', scrollTrigger:{trigger:'.tour-collage', start:'top bottom', end:'bottom top', scrub:1.6}});
-
-    /* review quote pop */
-    gsap.from('.review blockquote', {scale:.94, opacity:0, duration:1, ease:'power3.out', scrollTrigger:{trigger:'.review', start:'top 70%', once:true}});
-  } else {
-    document.querySelectorAll('.hero h1 .ln>span').forEach(function(s){ s.style.transform='none'; });
-    if (window.__baSet) window.__baSet(50);
+    var ds = document.getElementById('doorSign'); if (ds) ds.style.filter = 'none';
   }
-  animateCounters();
-});
+
+  function railInit(){
+    var links = Array.prototype.slice.call(document.querySelectorAll('#rail a'));
+    var secs = links.map(function(a){ return document.getElementById(a.getAttribute('data-ch')); });
+    var solidIds = ['smiles'];
+    function setActive(i){
+      links.forEach(function(a,j){ a.classList.toggle('on', i===j); });
+      var id = secs[i] && secs[i].id;
+      document.getElementById('rail').classList.toggle('light', solidIds.indexOf(id) !== -1);
+    }
+    function onScroll(){
+      var y = window.scrollY + window.innerHeight * .42, idx = 0;
+      secs.forEach(function(s, i){ if (s && s.offsetTop <= y) idx = i; });
+      setActive(idx);
+    }
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  }
+
+  function sliderInit(noAnim){
+    var frame = document.getElementById('baFrame');
+    if (!frame) return;
+    var pos = 50, dragging = false, autoTween = null;
+    function setPos(p){
+      pos = Math.max(2, Math.min(98, p));
+      frame.style.setProperty('--pos', pos + '%');
+      frame.setAttribute('aria-valuenow', Math.round(pos));
+    }
+    function stopAuto(){ if (autoTween){ autoTween.kill(); autoTween = null; } }
+    function fromEvent(e){ var r = frame.getBoundingClientRect(); setPos((e.clientX - r.left) / r.width * 100); }
+    frame.addEventListener('pointerdown', function(e){ dragging = true; stopAuto(); var h = document.getElementById('baHint'); if (h) h.classList.add('off'); frame.setPointerCapture(e.pointerId); fromEvent(e); });
+    frame.addEventListener('pointermove', function(e){ if (dragging) fromEvent(e); });
+    ['pointerup','pointercancel'].forEach(function(ev){ frame.addEventListener(ev, function(){ dragging = false; }); });
+    frame.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowLeft'){ stopAuto(); setPos(pos + 4); e.preventDefault(); }
+      if (e.key === 'ArrowRight'){ stopAuto(); setPos(pos - 4); e.preventDefault(); }
+    });
+    window.__baStart = function(){
+      if (noAnim || !window.gsap){ setPos(50); return; }
+      autoTween = gsap.fromTo(frame, {'--pos':'14%'}, {'--pos':'66%', duration:2.2, ease:'power2.inOut',
+        onUpdate:function(){ frame.setAttribute('aria-valuenow', Math.round(parseFloat(getComputedStyle(frame).getPropertyValue('--pos')))); }});
+    };
+  }
 })();
 </script>
+<noscript><style>
+.stage{display:none}
+.chapter{background-color:#08142C;background-size:cover;background-position:center;min-height:100vh}
+#reception{background-image:linear-gradient(rgba(8,20,44,.45),rgba(8,20,44,.45)),url('a/s-reception.webp')}
+#room{background-image:linear-gradient(rgba(8,20,44,.45),rgba(8,20,44,.45)),url('a/s-room.webp')}
+#doctor{background-image:linear-gradient(rgba(8,20,44,.6),rgba(8,20,44,.6)),url('a/s-work.webp')}
+.desk{background-image:linear-gradient(rgba(8,20,44,.66),rgba(8,20,44,.66)),url('a/hero-bg.webp')}
+#doorSign{filter:none}
+</style></noscript>
 </body>
 </html>
